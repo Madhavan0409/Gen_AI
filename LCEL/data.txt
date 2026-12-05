@@ -1,0 +1,38 @@
+JOHN DOE
+Email: john.doe@email.com | Phone: (555) 123-4567 | LinkedIn: linkedin.com/in/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced Data Scientist with 5+ years of expertise in machine learning, statistical analysis, and data visualization. Proven track record of delivering data-driven solutions that improve business outcomes.
+
+TECHNICAL SKILLS
+- Programming Languages: Python, R, SQL
+- Machine Learning: Scikit-learn, TensorFlow, Keras, XGBoost
+- Data Analysis & Visualization: Pandas, NumPy, Matplotlib, Seaborn, Tableau
+- Big Data Technologies: Spark, Hadoop
+- Databases: MySQL, PostgreSQL, MongoDB
+- Cloud Platforms: AWS, Google Cloud Platform
+- Tools: Jupyter Notebook, Git, Docker
+
+PROFESSIONAL EXPERIENCE
+
+Senior Data Scientist | TechCorp Solutions | Jan 2021 - Present
+- Developed predictive models using machine learning algorithms achieving 92% accuracy
+- Built automated data pipelines processing 10M+ records daily
+- Led team of 3 junior data scientists in NLP project reducing processing time by 40%
+
+Data Scientist | DataInsights Inc. | Jun 2019 - Dec 2020
+- Created recommendation system using collaborative filtering for e-commerce platform
+- Performed exploratory data analysis on customer behavior dataset (500K+ records)
+- Implemented A/B testing framework resulting in 15% conversion rate improvement
+
+Junior Data Analyst | AnalyticsPro | Jan 2019 - May 2019
+- Developed dashboards using Tableau for executive reporting
+- Cleaned and preprocessed datasets for analysis
+
+EDUCATION
+Master of Science in Data Science | State University | 2019
+Bachelor of Science in Statistics | State University | 2017
+
+CERTIFICATIONS
+- AWS Certified Machine Learning Specialty
+- Google Professional Data Engineer
