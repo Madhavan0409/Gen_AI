@@ -156,8 +156,7 @@ Below are captured screenshots from running notebooks. Each shows the notebook i
 ## 📬 Let's Connect
 
 **GitHub:** [@Madhavan0409](https://github.com/Madhavan0409)
-**Portfolio:** [AI_portfolio](https://github.com/Madhavan0409/AI_portfolio)
-**LinkedIn:** [madhavan-c](https://www.linkedin.com/in/madhavan-c-a3b7b22b2/)
+**Portfolio:** [madhavan0409.github.io/AI_portfolio](https://madhavan0409.github.io/AI_portfolio/)
 
 --- 
 <div align="center">
